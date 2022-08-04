@@ -9,9 +9,8 @@
 7. [WEATHER](#N7)
 
 WELCOME TO JAVASCRIPT <a id="N1"></a>
----
-## const and let
-### const 
+### const and let
+#### const 
 - 변하지 않는 값(constant), 주로 사용
 ### let 
 - 변하는 값
@@ -22,10 +21,3 @@ WELCOME TO JAVASCRIPT <a id="N1"></a>
 ### undefined
 - variable이 메모리에 만들어졌고 그것을 컴퓨터가 인지하지만 값이 없는 것
 ## Object
-
-JAVASCRIPT ON THE BROWSER <a id="N2"></a>
-LOGIN <a id="N3"></a>
-CLOCK <a id="N4"></a>
-QUOTES AND BACKGROUND <a id="N5"></a>
-TO DO LIST <a id="N6"></a>
-WEATHER <a id="N7"></a>
